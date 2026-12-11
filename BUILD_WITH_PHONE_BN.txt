@@ -1,0 +1,14 @@
+শুধু Android ফোন দিয়ে APK বানানোর ক্লাউড বিল্ড নির্দেশনা
+
+এই ZIP-এ GitHub Actions workflow যোগ করা আছে। GitHub-এর ক্লাউড কম্পিউটার APK তৈরি করবে; ফোনে Android Studio লাগবে না।
+
+1) ZIP Extract করুন।
+2) GitHub.com-এ সাইন ইন করে New repository তৈরি করুন (Public বা Private)।
+3) Repository-তে Add file > Upload files ব্যবহার করে Extract করা প্রজেক্টের সব ফাইল ও ফোল্ডার আপলোড করুন। .github ফোল্ডারসহ আপলোড করতে হবে।
+4) Commit changes করুন।
+5) Repository-র Actions ট্যাবে যান।
+6) Build Android APK workflow খুলে Run workflow চাপুন।
+7) Build শেষ হলে workflow run-এর নিচে Artifacts থেকে EBRAHIM-AI-SIGNAL-PRO-debug ডাউনলোড করুন।
+8) ZIP artifact খুলে app-debug.apk ফোনে ইনস্টল করুন।
+
+দ্রষ্টব্য: মোবাইল ব্রাউজারে GitHub-এ পুরো ফোল্ডার স্ট্রাকচার আপলোড করা কঠিন হতে পারে। .github/workflows/android.yml অবশ্যই ঠিক সেই path-এ থাকতে হবে। GitHub account না থাকলে আগে account খুলতে হবে।
